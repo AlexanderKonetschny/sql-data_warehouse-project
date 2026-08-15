@@ -47,6 +47,8 @@ After completing my master's degree in materials science, I worked in research a
 Throughout this time, I have never lost my fascination with creating value from raw data, preferably in an automated way.
 That's why I completed further training in data science to pursue my passion for developing smart insights and applicable solutions from complex data.
 
+Today, I work as an AI Engineer, building production-ready conversational and voice AI assistants — from requirements analysis and conversation design through prompt engineering to go-live. I orchestrate complex automation workflows and integrate them with business systems such as Salesforce, Microsoft Graph API, and other CRM platforms via REST APIs, while combining models like Anthropic Claude and Google Gemini with tool-/function-calling for dynamic, data-driven processes. What I enjoy most is translating a client's real-world problem into a working technical solution — and using SQL to query and shape the data that powers it.
+
 _Hold the vision, trust the process_
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexander-konetschny-401501191/)
